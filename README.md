@@ -35,5 +35,5 @@ Welcome to my GitHub profile! I am a developer focused on building responsive, u
 
 ### 📫 Connect with Me
 - **LinkedIn:** https://www.linkedin.com/in/pasha-daveduk
-- **Telegram:** [@Skyeeel25](https://t.me/@Skyeeel25) *(замени на свой ник или убери строку)*
+- **Telegram:** [@Skyeeel25](https://t.me/@Skyeeel25) 
 - **Email:** davedukpasha25cv@gmail.com
