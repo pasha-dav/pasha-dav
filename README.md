@@ -34,14 +34,6 @@ Welcome to my GitHub profile! I am a developer focused on building responsive, u
 ---
 
 ### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com) *(замени на свою ссылку)*
-- **Telegram:** [@your_telegram](https://t.me/your_telegram) *(замени на свой ник или убери строку)*
-- **Email:** [your.email@example.com](mailto:your.email@example.com) *(замени на свою почту)*
-
----
-
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=pasha-dav&show_icons=true&theme=tokyonight&hide_border=true" alt="Pavlo's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pasha-dav&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>
+- **LinkedIn:** https://www.linkedin.com/in/pasha-daveduk
+- **Telegram:** [@Skyeeel25](https://t.me/@Skyeeel25) *(замени на свой ник или убери строку)*
+- **Email:** davedukpasha25cv@gmail.com
